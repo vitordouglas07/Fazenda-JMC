@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Fazenda JMC</title>
+  <link href="https://fonts.googleapis.com/css2?family=Lato:wght@400;700&family=Montserrat:wght@600;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+ <header>
+  <nav>
+    <a href="#sobre">Sobre</a>
+    <a href="#produtos">Produtos</a>
+    <a href="#contato">Contato</a>
+     </nav>
+
+  <div class="hero-texto">
+    <h1>Fazenda JMC</h1>
+    <p>
+        <strong>Bananas frescas, direto do campo.</strong><br>
+  Do pé para a sua mesa, com o sabor de quem planta com cuidado.
+</p>
+    <a class="botao" href="#produtos">Ver produtos</a>
+  </div>
+</header>
+
+  <main>
+    <section id="sobre" class="sobre">
+  <div>
+    <h2>Sobre a fazenda</h2>
+    <p>A Fazenda JMC cultiva banana na região de Juazeiro (BA), com colheita feita no ponto certo para chegar fresca à sua mesa. Trabalhamos com três variedades e atendemos pedidos pelo WhatsApp, de forma simples e direta.</p>
+  </div>
+  <img src="imagens/banana3.jpg" alt="Bananas colhidas na Fazenda JMC">
+</section>
+
+    <section id="produtos">
+  <h2>Nossos produtos</h2>
+  <div class="cards">
+
+   <article class="card" data-nome="Banana Prata" data-preco="6">
+  <img src="imagens/banana Prata.webp" alt="Banana Prata">
+  <h3>Banana Prata</h3>
+  <p>A mais popular do Brasil: firme, de sabor equilibrado e ótima para comer ao natural.</p>
+  <p class="preco">R$ 6,00 por kg</p>
+  <div class="quantidade">
+    <button type="button" class="menos">-</button>
+    <span class="qtd">0</span>
+    <button type="button" class="mais">+</button>
+  </div>
+  <p class="subtotal">Subtotal: R$ 0,00</p>
+</article>
+
+  <article class="card" data-nome="Banana Maçã" data-preco="5">
+  <img src="imagens/Banana maça.jpg" alt="Banana Maça">
+  <h3>Banana Maçã</h3>
+  <p>Menor e adocicada, com um leve toque de acidez que lembra a maçã.</p>
+  <p class="preco">R$ 5,00 por kg</p>
+  <div class="quantidade">
+    <button type="button" class="menos">-</button>
+    <span class="qtd">0</span>
+    <button type="button" class="mais">+</button>
+  </div>
+  <p class="subtotal">Subtotal: R$ 0,00</p>
+</article>
+
+   <article class="card" data-nome="Banana Nanica" data-preco="4">
+  <img src="imagens/Banana Nanica.jpg" alt="Banana Nanica">
+  <h3>Banana Nanica</h3>
+  <p>Macia e bem doce, perfeita para vitaminas, bolos e para as crianças.</p>
+  <p class="preco">R$ 4,00 por kg</p>
+  <div class="quantidade">
+    <button type="button" class="menos">-</button>
+    <span class="qtd">0</span>
+    <button type="button" class="mais">+</button>
+  </div>
+  <p class="subtotal">Subtotal: R$ 0,00</p>
+    </article>   <!-- fim do último card -->
+  </div>         <!-- fim do div.cards -->
+
+  <div class="resumo">
+    <h3>Seu pedido</h3>
+    <p>Total: <strong id="total">R$ 0,00</strong></p>
+    <a id="enviar" class="botao" href="#" target="_blank">Enviar pedido pelo WhatsApp</a>
+  </div>
+
+</section>
+
+</section>
+<section id="contato">
+  <h2>Contato</h2>
+  <p>WhatsApp: (+55) 00000-0000</p>
+
+  <a class="botao" href="https://www.google.com/maps/search/?api=1&query=-9.554863,-40.6209032" target="_blank">Como chegar</a>
+</section>
+  </main>
+<footer>
+  <p>© 2026 Fazenda JMC · Projeto de portfólio, contatos ilustrativos</p>
+  <p>Imagens: <a href="https://www.freepik.com" target="_blank" style="color: rgb(255, 255, 255);">Designed by Freepik</a></p>
+</footer>
+  <script src="script.js"></script>
+</body>
+</html>
